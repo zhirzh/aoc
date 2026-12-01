@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "test": "./test.sh",
-    "watch": "tsx watch"
+    "test": "./scripts.sh test",
+    "watch": "./scripts.sh watch"
   },
   "dependencies": {
     "@types/node": "^26.6.11",

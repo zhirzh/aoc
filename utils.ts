@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 export const Grid = {
   copy(grid: string[][]): string[][] {
     return grid.map((row) => row.slice());
@@ -15,7 +17,7 @@ export const Grid = {
     const C = grid[0].length;
 
     const newGrid: string[][] = Array.from({ length: C }, () =>
-      Array.from({ length: R })
+      Array.from({ length: R }),
     );
 
     for (let r = 0; r < R; r++) {
@@ -37,6 +39,15 @@ export function log(depth: number, ...msg: any[]) {
   const tab = 2;
   const indent = tab * depth - 1;
   console.log(" ".repeat(indent), ...msg);
+}
+
+export function splitLines(text: string) {
+  return text.split("\n").filter(Boolean);
+}
+
+export function readLines(path: string) {
+  const text = readFileSync(path, "utf8");
+  return splitLines(text);
 }
 
 export type Result = [par1: number | null, part2: number | null];
