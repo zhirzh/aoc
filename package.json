@@ -1,11 +1,11 @@
 {
   "scripts": {
-    "test": "tsx",
+    "test": "./test.sh",
     "watch": "tsx watch"
   },
   "dependencies": {
-    "@types/node": "^25.0.3",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   }
 }

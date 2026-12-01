@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { Grid, Result, checkSolve } from "./utils";
+import { Grid, Result, checkSolve } from "@/utils";
 
 const sample = `
 .......S.......

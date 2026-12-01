@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { Result, checkSolve } from "./utils";
+import { Result, checkSolve } from "@/utils";
 
 const sample = `987654321111111
 811111111111119
