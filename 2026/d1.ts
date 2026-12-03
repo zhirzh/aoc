@@ -1,5 +1,4 @@
 import { checkSolve, splitLines, Result, readLines } from "@/utils";
-import { readFileSync } from "node:fs";
 
 const sample = splitLines(`57
 57
